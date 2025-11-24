@@ -6,44 +6,74 @@
     <title>Main Portal</title>
 
     <style>
-        .portal-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
+        body {
             height: 100vh;
-            gap: 25px;
+            background: linear-gradient(135deg, #dfe9f3 0%, #ffffff 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
 
-        .portal-btn {
-            padding: 15px 30px;
+        .portal-container {
+            text-align: center;
+            width: 60%;
+        }
+
+        .title {
+            font-size: 42px;
+            font-weight: bold;
+            margin-bottom: 40px;
+        }
+
+        .portal-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            justify-content: center;
+        }
+
+        .portal-card {
             background: white;
-            border-radius: 8px;
+            padding: 25px;
+            border-radius: 15px;
             text-decoration: none;
             color: #222;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-            font-size: 20px;
+            font-size: 22px;
             font-weight: bold;
-            transition: 0.2s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.25s;
         }
 
-        .portal-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+        .portal-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+        }
+
+        .full-width {
+            grid-column: span 2;
         }
     </style>
+
 </head>
 
 <body>
 
 <div class="portal-container">
-    <h1>Welcome to My Personal Website</h1>
 
-    <a class="portal-btn" href="index.html">Home Page</a>
-    <a class="portal-btn" href="about.html">About Me</a>
-    <a class="portal-btn" href="skills.html">Skills & Resume</a>
-    <a class="portal-btn" href="portfolio.html">Portfolio</a>
-    <a class="portal-btn" href="contact.html">Contact</a>
+    <div class="title">Welcome to My Personal Website</div>
+
+    <div class="portal-grid">
+
+        <a class="portal-card full-width" href="index.html">Home</a>
+
+        <a class="portal-card" href="about.html">About Me</a>
+        <a class="portal-card" href="skills.html">Skills & Resume</a>
+
+        <a class="portal-card" href="portfolio.html">Portfolio</a>
+        <a class="portal-card" href="contact.html">Contact</a>
+
+    </div>
+
 </div>
 
 </body>
