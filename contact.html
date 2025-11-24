@@ -21,23 +21,31 @@
     <p><strong>شماره تماس:</strong> 09109898049</p>
     <p><strong>آدرس:</strong> تهران، خیابان هاشمی، نرسیده به جیحون</p>
 
-    <form>
+    <!-- فرم -->
+    <form onsubmit="return false;">
         <input type="text" placeholder="نام شما" required>
         <input type="email" placeholder="ایمیل" required>
         <textarea rows="5" placeholder="پیام شما" required></textarea>
-    
-        <label for="showPopup" class="send-btn">
-            ارسال
-        </label>
+
+        <!-- دکمه‌ای که پاپ‌آپ را فعال می‌کند -->
+        <label for="showPopup" class="send-btn">ارسال</label>
     </form>
-    
-    <input type="checkbox" id="showPopup">
-    
-    <div class="popup-bg">
-        <div class="popup-box">
-            <h3>پیام شما ارسال شد</h3>
-            <p>سپاس از پیام شما.</p>
-            <label for="showPopup" class="popup-close">بستن</label>
-        </div>
+
+</div>
+
+<!-- چک‌باکس پنهان کنترل پاپ‌آپ -->
+<input type="checkbox" id="showPopup">
+
+<!-- پاپ‌آپ -->
+<div class="popup-bg">
+    <div class="popup-box">
+        <h3>پیام شما ارسال شد</h3>
+        <p>سپاس از پیام شما.</p>
+
+        <!-- بستن پاپ‌آپ -->
+        <label for="showPopup" class="popup-close">بستن</label>
     </div>
-    
+</div>
+
+</body>
+</html>
