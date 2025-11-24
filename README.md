@@ -34,14 +34,70 @@ project
 
 ### ابزارهای بررسی‌شده
 
-| ابزار | کیفیت UI | کاربرد | لینک |
-|------|----------|---------|------|
-| Galileo AI | عالی | طراحی UI مینیمال | https://www.usegalileo.ai |
-| Figma AI | بسیار خوب | تولید Layout و Components | https://www.figma.com/ai |
-| Uizard | متوسط | Mockup سریع | https://uizard.io |
-| Relume AI | خوب | ساخت Wireframe ساختاری | https://www.relume.io/ai |
-| Midjourney | عالی (غیررسمی) | طراحی تصویری هنری | https://www.midjourney.com |
-| Framer AI | خوب | تولید سایت کامل | https://framer.com/ai |
+<table style="width:100%; border-collapse: collapse; text-align:right; direction:rtl; font-family:Tahoma; font-size:15px;">
+  <tr style="background:#e8eef7; border:1px solid #777;">
+    <th style="padding:10px; border:1px solid #777;">ابزار</th>
+    <th style="padding:10px; border:1px solid #777;">کیفیت UI</th>
+    <th style="padding:10px; border:1px solid #777;">مناسب برای وب</th>
+    <th style="padding:10px; border:1px solid #777;">مزایا</th>
+    <th style="padding:10px; border:1px solid #777;">معایب</th>
+    <th style="padding:10px; border:1px solid #777;">لینک</th>
+  </tr>
+
+  <tr>
+    <td style="padding:10px; border:1px solid #777;">Galileo AI</td>
+    <td style="padding:10px; border:1px solid #777;">عالی</td>
+    <td style="padding:10px; border:1px solid #777;">بله</td>
+    <td style="padding:10px; border:1px solid #777;">طراحی UI واقعی قابل تبدیل به HTML/CSS</td>
+    <td style="padding:10px; border:1px solid #777;">ظاهر کمتر هنری</td>
+    <td style="padding:10px; border:1px solid #777;"><a href="https://www.usegalileo.ai">لینک</a></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px; border:1px solid #777;">Figma AI</td>
+    <td style="padding:10px; border:1px solid #777;">بسیار خوب</td>
+    <td style="padding:10px; border:1px solid #777;">بله</td>
+    <td style="padding:10px; border:1px solid #777;">تولید Layout واقعی و منظم</td>
+    <td style="padding:10px; border:1px solid #777;">ظاهر هنری کم</td>
+    <td style="padding:10px; border:1px solid #777;"><a href="https://www.figma.com/ai">لینک</a></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px; border:1px solid #777;">Uizard</td>
+    <td style="padding:10px; border:1px solid #777;">متوسط رو به خوب</td>
+    <td style="padding:10px; border:1px solid #777;">بله</td>
+    <td style="padding:10px; border:1px solid #777;">خروجی سریع برای Mockup</td>
+    <td style="padding:10px; border:1px solid #777;">محدودیت در جزئیات</td>
+    <td style="padding:10px; border:1px solid #777;"><a href="https://uizard.io">لینک</a></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px; border:1px solid #777;">Relume AI</td>
+    <td style="padding:10px; border:1px solid #777;">خوب</td>
+    <td style="padding:10px; border:1px solid #777;">بله</td>
+    <td style="padding:10px; border:1px solid #777;">Wireframe تمیز و ساختاریافته</td>
+    <td style="padding:10px; border:1px solid #777;">ظاهر ساده</td>
+    <td style="padding:10px; border:1px solid #777;"><a href="https://www.relume.io/ai">لینک</a></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px; border:1px solid #777;">Midjourney</td>
+    <td style="padding:10px; border:1px solid #777;">عالی (هنری)</td>
+    <td style="padding:10px; border:1px solid #777;">خیر</td>
+    <td style="padding:10px; border:1px solid #777;">تصاویر فوق‌العاده جذاب و خلاقانه</td>
+    <td style="padding:10px; border:1px solid #777;">UI واقعی تولید نمی‌کند</td>
+    <td style="padding:10px; border:1px solid #777;"><a href="https://midjourney.com">لینک</a></td>
+  </tr>
+
+  <tr>
+    <td style="padding:10px; border:1px solid #777;">Framer AI</td>
+    <td style="padding:10px; border:1px solid #777;">خوب</td>
+    <td style="padding:10px; border:1px solid #777;">نسبتاً بله</td>
+    <td style="padding:10px; border:1px solid #777;">تولید صفحات کامل با پرامپت</td>
+    <td style="padding:10px; border:1px solid #777;">نیازمند JS (مغایر با تمرین)</td>
+    <td style="padding:10px; border:1px solid #777;"><a href="https://framer.com/ai">لینک</a></td>
+  </tr>
+</table>
 
 ---
 
