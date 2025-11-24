@@ -16,38 +16,82 @@
 
     <h1>رزومه</h1>
 
-    <h2>سوابق تحصیلی</h2>
-    <ul>
-        <li>کارشناسی ارشد GIS — دانشگاه خواجه نصیر (در حال تحصیل)</li>
-        <li>کارشناسی عمران – نقشه‌برداری — دانشگاه خواجه نصیر (1389–1393) — معدل: 14.79</li>
-    </ul>
+    <!-- ================== TABS ================== -->
+    <h2>رزومه طبقه‌بندی‌شده</h2>
 
-    <h2>سوابق کاری</h2>
+    <div class="tabs">
 
-    <h3>پروژه‌های عمرانی</h3>
-    <ul>
-        <li>
-            کارشناس نقشه‌برداری – پروژه اسکلت‌بندی ساختمان الماس، بازار ایران  
-            (شرکت آران سیج – پاییز و زمستان 96)
-        </li>
-    </ul>
+        <!-- Tab Buttons -->
+        <input type="radio" id="tab1" name="tabs" checked>
+        <label for="tab1">مهارت‌ها</label>
 
-    <h3>پروژه‌های تحقیقاتی</h3>
-    <ul>
-        <li>ترجمه کتاب‌ها و مقالات تخصصی GIS</li>
-        <li>ایجاد پایگاه داده برای نیروی انتظامی — پژوهشگر (زمستان 93 تا بهار 95)</li>
-        <li>مدرس GIS و زبان انگلیسی — آموزشگاه میرعلوی (تابستان 97 تا بهار 98)</li>
-    </ul>
+        <input type="radio" id="tab2" name="tabs">
+        <label for="tab2">سوابق کاری</label>
 
-    <h2>مهارت‌ها</h2>
-    <ul>
-        <li>ArcGIS, ArcMap, ArcCatalog (پیشرفته)</li>
-        <li>AutoCAD, Civil 3D (متوسط)</li>
-        <li>Python, C++ (متوسط)</li>
-        <li>MATLAB, Maple (متوسط)</li>
-        <li>ICDL — Word, Excel, PowerPoint (پیشرفته)</li>
-        <li>زبان انگلیسی — CEFR سطح C1 و SEPTO 601</li>
-    </ul>
+        <input type="radio" id="tab3" name="tabs">
+        <label for="tab3">تحصیلات</label>
+
+        <!-- ========== Tab 1 Content ========== -->
+        <div class="tab-content" id="content1">
+            <ul>
+                <li>ArcGIS ، ArcMap ، ArcCatalog — سطح پیشرفته</li>
+                <li>AutoCAD ، Civil 3D — سطح متوسط</li>
+                <li>Python ، C++ — سطح متوسط</li>
+                <li>MATLAB ، Maple — سطح متوسط</li>
+                <li>مهارت‌های ICDL — سطح پیشرفته</li>
+                <li>زبان انگلیسی — سطح CEFR C1 و SEPTO 601</li>
+            </ul>
+        </div>
+
+        <!-- ========== Tab 2 Content ========== -->
+        <div class="tab-content" id="content2">
+            <ul>
+                <li>کارشناس نقشه‌برداری — پروژه اسکلت‌بندی ساختمان الماس (شرکت آران سیج — 96)</li>
+                <li>پژوهشگر ایجاد پایگاه داده GIS برای نیروی انتظامی (زمستان 93 تا بهار 95)</li>
+                <li>مدرس GIS و زبان انگلیسی — آموزشگاه میرعلوی (97 تا 98)</li>
+            </ul>
+        </div>
+
+        <!-- ========== Tab 3 Content ========== -->
+        <div class="tab-content" id="content3">
+            <ul>
+                <li>کارشناسی ارشد GIS — دانشگاه صنعتی خواجه نصیرالدین طوسی (در حال تحصیل)</li>
+                <li>کارشناسی عمران – نقشه‌برداری — دانشگاه خواجه نصیر (1389–1393) — معدل 14.79</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- ================== ACCORDION ================== -->
+    <h2>بخش‌های تکمیلی</h2>
+
+    <div class="accordion">
+
+        <div class="acc-item">
+            <input type="checkbox" id="acc1">
+            <label for="acc1">مهارت‌های تکمیلی</label>
+            <div class="acc-content">
+                <p>کار با تجهیزات نقشه‌برداری (GPS، توتال)، آشنایی با سیستم‌های مختصات، پایه‌سازی و کنترل پروژه‌های عمرانی.</p>
+            </div>
+        </div>
+
+        <div class="acc-item">
+            <input type="checkbox" id="acc2">
+            <label for="acc2">دوره‌ها و فعالیت‌های آموزشی</label>
+            <div class="acc-content">
+                <p>تدریس مفاهیم GIS، ترجمه متون تخصصی، شرکت در دوره‌های مترجمی مؤسسه سفیر، آموزش نرم‌افزارهای مکانی.</p>
+            </div>
+        </div>
+
+        <div class="acc-item">
+            <input type="checkbox" id="acc3">
+            <label for="acc3">پروژه‌های پژوهشی</label>
+            <div class="acc-content">
+                <p>همکاری در پروژه‌های تحقیقاتی دانشگاهی، ترجمه کتاب‌های GIS مدرن، مشارکت در توسعه پایگاه‌داد‌ه‌های مکانی سازمانی.</p>
+            </div>
+        </div>
+
+    </div>
 
 </div>
 
