@@ -1,4 +1,6 @@
-/* =========== Base =========== */
+/* =======================================
+   RESET & BASE
+======================================= */
 * {
     margin: 0;
     padding: 0;
@@ -13,9 +15,11 @@ body {
     line-height: 1.9;
 }
 
-/* =========== Navbar =========== */
+/* =======================================
+   NAVBAR
+======================================= */
 nav {
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.95);
     padding: 14px 45px;
     border-bottom: 2px solid #d0d0d0;
     position: sticky;
@@ -37,7 +41,9 @@ nav a:hover {
     color: #023e8a;
 }
 
-/* =========== Container =========== */
+/* =======================================
+   CONTAINER
+======================================= */
 .container {
     max-width: 900px;
     margin: 50px auto;
@@ -47,7 +53,9 @@ nav a:hover {
     box-shadow: 0 12px 35px rgba(0,0,0,0.1);
 }
 
-/* =========== Headers =========== */
+/* =======================================
+   HEADERS
+======================================= */
 h1 {
     font-size: 2rem;
     font-weight: 800;
@@ -71,12 +79,26 @@ h3 {
     margin-bottom: 10px;
 }
 
-/* Paragraph & List */
-p { margin-bottom: 12px; text-align: justify; }
-ul { margin-right: 20px; margin-bottom: 10px; }
-ul li { margin-bottom: 8px; }
+/* =======================================
+   TEXT & LISTS
+======================================= */
+p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
 
-/* =========== Cards (Portfolio) =========== */
+ul {
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* =======================================
+   GRID (Used in portfolio)
+======================================= */
 .grid-3 {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -91,12 +113,15 @@ ul li { margin-bottom: 8px; }
     box-shadow: 0 8px 18px rgba(0, 119, 182, 0.15);
     transition: 0.25s ease;
 }
+
 .card:hover {
     transform: translateY(-6px);
     box-shadow: 0 10px 30px rgba(0, 119, 182, 0.25);
 }
 
-/* =========== Contact Form =========== */
+/* =======================================
+   FORMS (CONTACT PAGE)
+======================================= */
 form input,
 form textarea {
     width: 100%;
@@ -107,6 +132,7 @@ form textarea {
     font-family: inherit;
     transition: 0.2s ease;
 }
+
 form input:focus,
 form textarea:focus {
     border-color: #0096c7;
@@ -124,13 +150,16 @@ form button {
     cursor: pointer;
     transition: 0.25s ease;
 }
+
 form button:hover {
     background: #0077b6;
     transform: translateY(-3px);
     box-shadow: 0 6px 18px rgba(0,119,182,0.3);
 }
 
-/* =========== Contact Popup =========== */
+/* =======================================
+   POPUP MESSAGE (contact.html)
+======================================= */
 .msg-success {
     position: fixed;
     top: 0; left: 0;
@@ -139,36 +168,48 @@ form button:hover {
     display: none;
     justify-content: center;
     align-items: center;
-    z-index: 200;
+    z-index: 500;
 }
 
-.msg-success:target {
+:target.msg-success {
     display: flex;
-    animation: fadeIn 0.4s ease;
+    animation: fadeIn 0.35s ease;
 }
 
 .msg-box {
     background: #ffffff;
-    padding: 25px 40px;
-    border-radius: 16px;
+    padding: 30px 45px;
+    border-radius: 18px;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    box-shadow: 0px 12px 35px rgba(0,0,0,0.25);
+}
+
+.msg-box h3 {
+    margin-bottom: 12px;
+    color: #023e8a;
 }
 
 .close-msg {
-    margin-top: 15px;
     display: inline-block;
+    margin-top: 15px;
     padding: 10px 20px;
     background: #0077b6;
     color: #fff;
-    border-radius: 50px;
     text-decoration: none;
+    border-radius: 30px;
     font-weight: bold;
 }
 
-/* =========== Tabs (Resume) =========== */
-.tabs { margin-top: 25px; }
-.tabs input { display: none; }
+/* =======================================
+   TABS (Resume.html)
+======================================= */
+.tabs {
+    margin-top: 25px;
+}
+
+.tabs input {
+    display: none;
+}
 
 .tabs label {
     padding: 10px 15px;
@@ -195,8 +236,12 @@ form button:hover {
     display: block;
 }
 
-/* =========== Accordion =========== */
-.accordion { margin-top: 15px; }
+/* =======================================
+   ACCORDION (Resume.html)
+======================================= */
+.accordion {
+    margin-top: 20px;
+}
 
 .acc-item {
     margin-bottom: 12px;
@@ -215,7 +260,9 @@ form button:hover {
     cursor: pointer;
 }
 
-.acc-item input { display: none; }
+.acc-item input {
+    display: none;
+}
 
 .acc-content {
     max-height: 0;
@@ -226,12 +273,38 @@ form button:hover {
 }
 
 .acc-item input:checked ~ .acc-content {
-    max-height: 160px;
+    max-height: 180px;
     padding: 15px 18px;
 }
 
-/* Fade animation */
+/* =======================================
+   ANIMATIONS
+======================================= */
 @keyframes fadeIn {
-    from { opacity: 0; }
-    to   { opacity: 1; }
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* =======================================
+   RESPONSIVE
+======================================= */
+@media(max-width: 700px) {
+
+    .container {
+        margin: 20px 16px;
+        padding: 25px;
+    }
+
+    nav {
+        padding: 10px 20px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .tabs label {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
 }
