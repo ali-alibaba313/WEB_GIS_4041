@@ -311,3 +311,10 @@ form button:hover,
         font-size: 0.9rem;
     }
 }
+.home-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* وسط چین عمودی */
+    align-items: center;       /* وسط چین افقی */
+    text-align: center;
+}
