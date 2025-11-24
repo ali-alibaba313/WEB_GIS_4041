@@ -1,4 +1,4 @@
-/* --- تنظیمات پایه --- */
+/* =========== Base =========== */
 * {
     margin: 0;
     padding: 0;
@@ -13,7 +13,7 @@ body {
     line-height: 1.9;
 }
 
-/* --- ناوبار --- */
+/* =========== Navbar =========== */
 nav {
     background: rgba(255, 255, 255, 0.9);
     padding: 14px 45px;
@@ -37,7 +37,7 @@ nav a:hover {
     color: #023e8a;
 }
 
-/* --- کانتینر اصلی صفحات --- */
+/* =========== Container =========== */
 .container {
     max-width: 900px;
     margin: 50px auto;
@@ -47,7 +47,7 @@ nav a:hover {
     box-shadow: 0 12px 35px rgba(0,0,0,0.1);
 }
 
-/* --- تیترها --- */
+/* =========== Headers =========== */
 h1 {
     font-size: 2rem;
     font-weight: 800;
@@ -71,25 +71,12 @@ h3 {
     margin-bottom: 10px;
 }
 
-/* --- پاراگراف --- */
-p {
-    margin-bottom: 12px;
-    font-size: 1rem;
-    text-align: justify;
-}
+/* Paragraph & List */
+p { margin-bottom: 12px; text-align: justify; }
+ul { margin-right: 20px; margin-bottom: 10px; }
+ul li { margin-bottom: 8px; }
 
-/* --- لیست‌ها --- */
-ul {
-    margin-right: 20px;
-    margin-bottom: 10px;
-}
-
-ul li {
-    margin-bottom: 8px;
-    font-size: 0.95rem;
-}
-
-/* --- کارت‌ها / نمونه‌کار --- */
+/* =========== Cards (Portfolio) =========== */
 .grid-3 {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -104,13 +91,12 @@ ul li {
     box-shadow: 0 8px 18px rgba(0, 119, 182, 0.15);
     transition: 0.25s ease;
 }
-
 .card:hover {
     transform: translateY(-6px);
     box-shadow: 0 10px 30px rgba(0, 119, 182, 0.25);
 }
 
-/* --- فرم تماس --- */
+/* =========== Contact Form =========== */
 form input,
 form textarea {
     width: 100%;
@@ -118,10 +104,9 @@ form textarea {
     margin-bottom: 15px;
     border-radius: 10px;
     border: 1px solid #b5c7d3;
-    transition: 0.18s ease;
     font-family: inherit;
+    transition: 0.2s ease;
 }
-
 form input:focus,
 form textarea:focus {
     border-color: #0096c7;
@@ -133,42 +118,23 @@ form button {
     border-radius: 40px;
     border: none;
     background: #0096c7;
-    color: #fff;
+    color: white;
     font-size: 1rem;
     font-weight: 700;
     cursor: pointer;
     transition: 0.25s ease;
 }
-
 form button:hover {
     background: #0077b6;
     transform: translateY(-3px);
     box-shadow: 0 6px 18px rgba(0,119,182,0.3);
 }
 
-/* --- ریسپانسیو موبایل --- */
-@media(max-width: 700px) {
-
-    .container {
-        margin: 20px 16px;
-        padding: 25px;
-    }
-
-    nav {
-        padding: 10px 20px;
-    }
-
-    h1 {
-        font-size: 1.5rem;
-    }
-}
-/* پیام موفقیت بدون JS */
+/* =========== Contact Popup =========== */
 .msg-success {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
     background: rgba(0,0,0,0.45);
     display: none;
     justify-content: center;
@@ -200,7 +166,72 @@ form button:hover {
     font-weight: bold;
 }
 
+/* =========== Tabs (Resume) =========== */
+.tabs { margin-top: 25px; }
+.tabs input { display: none; }
+
+.tabs label {
+    padding: 10px 15px;
+    background: #e0ecf8;
+    display: inline-block;
+    margin-left: 4px;
+    border-radius: 8px 8px 0 0;
+    font-weight: bold;
+    cursor: pointer;
+    color: #023e8a;
+}
+
+.tab-content {
+    display: none;
+    padding: 20px;
+    background: white;
+    border-radius: 0 12px 12px 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+#tab1:checked ~ #content1,
+#tab2:checked ~ #content2,
+#tab3:checked ~ #content3 {
+    display: block;
+}
+
+/* =========== Accordion =========== */
+.accordion { margin-top: 15px; }
+
+.acc-item {
+    margin-bottom: 12px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    background: #ffffff;
+}
+
+.acc-item label {
+    display: block;
+    padding: 15px 18px;
+    background: #0077b6;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.acc-item input { display: none; }
+
+.acc-content {
+    max-height: 0;
+    overflow: hidden;
+    background: #f9fcff;
+    padding: 0 18px;
+    transition: 0.35s ease;
+}
+
+.acc-item input:checked ~ .acc-content {
+    max-height: 160px;
+    padding: 15px 18px;
+}
+
+/* Fade animation */
 @keyframes fadeIn {
-    from { opacity: 0 }
-    to { opacity: 1 }
+    from { opacity: 0; }
+    to   { opacity: 1; }
 }
