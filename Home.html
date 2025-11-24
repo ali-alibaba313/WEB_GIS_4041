@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>Main Portal</title>
+
+    <style>
+        .portal-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            gap: 25px;
+        }
+
+        .portal-btn {
+            padding: 15px 30px;
+            background: white;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #222;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            font-size: 20px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .portal-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="portal-container">
+    <h1>Welcome to My Personal Website</h1>
+
+    <a class="portal-btn" href="index.html">Home Page</a>
+    <a class="portal-btn" href="about.html">About Me</a>
+    <a class="portal-btn" href="skills.html">Skills & Resume</a>
+    <a class="portal-btn" href="portfolio.html">Portfolio</a>
+    <a class="portal-btn" href="contact.html">Contact</a>
+</div>
+
+</body>
+</html>
