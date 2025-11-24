@@ -137,15 +137,3 @@ project
 این Repository به‌صورت **Private** ایجاد شده و دسترسی `mahdin75` به آن داده شده است.
 
 ---
-
-## ✨ توسعه‌های آینده (Stage 2 & 3)
-
-- بهبود ریسپانسیو برای نسخه موبایل  
-- افزودن بخش Blog  
-- افزودن فرم واقعی تماس با Backend  
-
----
-
-## 🙌 سازنده
-
-This project is developed as part of Exercise 1 – Web Programming (No JavaScript, HTML/CSS Only).
