@@ -16,14 +16,18 @@
 ## 📌 ساختار پروژه
 
 ```
-project
-│── index.html
-│── about.html
-│── skills.html
-│── portfolio.html
+Project_1
+│── .git/
+│── images/
+│── about_me.html
 │── contact.html
-└── styles.css
-```
+│── Home.html
+│── portfolio.html
+│── Project.mp4
+│── README.md
+│── Resume.html
+└── Styles.css
+
 
 ---
 
