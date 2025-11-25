@@ -28,7 +28,7 @@ Project_1
 │── Resume.html
 └── Styles.css
 
-
+```
 ---
 
 ## 🎨 مرحله ۱ – بررسی ابزارهای AI برای طراحی UI
