@@ -238,25 +238,35 @@ form textarea:focus {
 /* =======================================
    PORTFOLIO — تبدیل مستطیل‌ها به کارت
 ======================================= */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* سه تا در هر ردیف */
+    gap: 30px;
+    
+}
 
-.portfolio-card {
+.card {
     background: rgba(255,255,255,0.9);
-    border-radius: 18px;
+    border-radius: 22px;
     padding: 30px;
-    box-shadow: 0 10px 30px rgba(0, 119, 182, 0.15);
+    box-shadow: 0 20px 60px rgba(0, 119, 182, 0.15);
     border: 1px solid #d9e8ff;
     margin-bottom: 25px;
     transition: 0.25s ease;
 }
+.card {
+    text-align: center;
+}
 
-.portfolio-card:hover {
+.card:hover {
     transform: translateY(-6px);
     box-shadow: 0 16px 38px rgba(0,119,182,0.25);
 }
 
-.portfolio-card h3 {
+
+.card h3 {
     color: #023e8a;
-    margin-bottom: 10px;
+    margin-bottom: 25px;
 }
 
 /* =======================================
@@ -356,3 +366,17 @@ form textarea:focus {
     background: #0077b6;
     transform: translateY(-2px);
 }
+/* ===== Hover Effect - Cards ===== */
+.card:hover {
+    background: #caf0f8 !important;
+    border-color: #caf0f8 !important;
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.35);
+}
+
+.card:hover .card-title,
+.card:hover .card-desc {
+    color: #af3f3f !important;
+}
+
+
