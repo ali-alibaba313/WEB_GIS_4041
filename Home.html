@@ -2,54 +2,110 @@
 <html lang="fa">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="Styles.css">
     <title>صفحه اصلی</title>
+    <link rel="stylesheet" href="Styles.css">
+    <style>
+        /* --- بهبود ظاهر صفحه اصلی فقط برای این صفحه --- */
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(140deg, #caf0f8 0%, #ffffff 60%);
+            border-radius: 18px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+            margin-bottom: 50px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            color: #023e8a;
+            margin-bottom: 15px;
+            font-weight: 900;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #444;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .card.super {
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 22px;
+            background: #f8fbff;
+            border: 1px solid #d9e8ff;
+            box-shadow: 0 10px 30px rgba(0, 119, 182, 0.20);
+            transition: 0.25s ease;
+        }
+
+        .card.super:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 14px 40px rgba(0, 119, 182, 0.30);
+        }
+
+        .home-icon {
+            font-size: 2.6rem;
+            margin-bottom: 10px;
+        }
+
+        .home-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+            color: #023e8a;
+        }
+
+        .home-desc {
+            font-size: 0.95rem;
+            color: #555;
+        }
+    </style>
 </head>
 
 <body>
 
-<!-- هدر ثابت -->
 <nav>
     <span style="font-weight:700; color:#023e8a;">وب‌سایت شخصی علی علی‌بابا</span>
 </nav>
 
-<!-- محتوای اصلی -->
-<div class="container" style="text-align:center; padding-top:60px; padding-bottom:70px;">
+<div class="container">
 
-    <h1 style="margin-bottom:15px; font-size:2.4rem;">خوش آمدید</h1>
-    <p style="font-size:1.15rem; color:#555; margin-bottom:50px;">
-        برای مشاهده بخش‌های مختلف، یکی از گزینه‌های زیر را انتخاب کنید.
-    </p>
+    <!-- سکشن خوش‌آمد -->
+    <div class="hero">
+        <h1>خوش آمدید</h1>
+        <p>
+            از اینجا می‌توانید بخش‌های مختلف سایت من را مرور کنید.  
+            رزومه، نمونه‌کارها، اطلاعات شخصی و راه‌های ارتباطی — همه در یک مکان.
+        </p>
+    </div>
 
-    <!-- شبکه کارت‌ها -->
+    <!-- کارت‌ها -->
     <div class="grid-3" style="grid-template-columns:repeat(2,1fr); gap:35px;">
 
-        <!-- کارت درباره من -->
-        <a href="about_me.html" class="card home-card">
-            <div class="home-card-icon">👤</div>
-            <h3>درباره من</h3>
-            <p>معرفی، سوابق و مهارت‌های فردی</p>
+        <a href="about_me.html" class="card super">
+            <div class="home-icon">👤</div>
+            <div class="home-title">درباره من</div>
+            <div class="home-desc">بیوگرافی، مهارت‌ها و معرفی کلی</div>
         </a>
 
-        <!-- کارت رزومه -->
-        <a href="Resume.html" class="card home-card">
-            <div class="home-card-icon">📄</div>
-            <h3>رزومه</h3>
-            <p>مهارت‌ها، تجربه‌ها و تحصیلات</p>
+        <a href="Resume.html" class="card super">
+            <div class="home-icon">📄</div>
+            <div class="home-title">رزومه</div>
+            <div class="home-desc">سوابق کاری، تحصیلی و توانمندی‌ها</div>
         </a>
 
-        <!-- کارت نمونه‌کار -->
-        <a href="portfolio.html" class="card home-card">
-            <div class="home-card-icon">🛠️</div>
-            <h3>نمونه‌کارها</h3>
-            <p>پروژه‌های GIS، ترجمه و فعالیت‌های حرفه‌ای</p>
+        <a href="portfolio.html" class="card super">
+            <div class="home-icon">🛠️</div>
+            <div class="home-title">نمونه‌کارها</div>
+            <div class="home-desc">پروژه‌های GIS، پژوهشی و ترجمه</div>
         </a>
 
-        <!-- کارت تماس -->
-        <a href="contact.html" class="card home-card">
-            <div class="home-card-icon">✉️</div>
-            <h3>ارتباط با من</h3>
-            <p>فرم تماس + اطلاعات ارتباطی</p>
+        <a href="contact.html" class="card super">
+            <div class="home-icon">✉️</div>
+            <div class="home-title">ارتباط با من</div>
+            <div class="home-desc">اطلاعات تماس + فرم پیام</div>
         </a>
 
     </div>
