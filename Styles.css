@@ -254,6 +254,7 @@ form textarea:focus {
     margin-bottom: 25px;
     transition: 0.25s ease;
 }
+
 .card {
     text-align: center;
 }
