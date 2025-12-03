@@ -21,31 +21,41 @@
     <p><strong>شماره تماس:</strong> 09109898049</p>
     <p><strong>آدرس:</strong> تهران، خیابان هاشمی، نرسیده به جیحون</p>
 
-    <!-- فرم -->
-    <form onsubmit="return false;">
-        <input type="text" placeholder="نام شما" required>
-        <input type="email" placeholder="ایمیل" required>
-        <textarea rows="5" placeholder="پیام شما" required></textarea>
-
-        <!-- دکمه‌ای که پاپ‌آپ را فعال می‌کند -->
-        <label for="showPopup" class="send-btn">ارسال</label>
-    </form>
-
-</div>
-
-<!-- چک‌باکس پنهان کنترل پاپ‌آپ -->
-<input type="checkbox" id="showPopup">
-
-<!-- پاپ‌آپ -->
-<div class="popup-bg">
-    <div class="popup-box">
-        <h3>پیام شما ارسال شد</h3>
-        <p>سپاس از پیام شما.</p>
-
-        <!-- بستن پاپ‌آپ -->
-        <label for="showPopup" class="popup-close">بستن</label>
+    <!DOCTYPE html>
+    <html lang="fa">
+    <head>
+        <meta charset="UTF-8">
+        <title>ارتباط با من</title>
+        <link rel="stylesheet" href="Styles.css">
+    </head>
+    
+    <body>
+    
+    <div class="contact-container">
+    
+        <h1>ارتباط با من</h1>
+    
+        <!-- پیام موفقیت -->
+        <div id="success" class="success-box">
+            پیام شما با موفقیت ارسال شد ✔️
+            <a href="contact.html" class="close-success">بستن</a>
+        </div>
+    
+        <!-- فرم -->
+        <form action="#success" method="GET" class="contact-form">
+    
+            <input type="text" name="name" placeholder="نام شما" required>
+    
+            <input type="email" name="email" placeholder="ایمیل" required>
+    
+            <textarea name="message" placeholder="پیام شما" rows="6" required></textarea>
+    
+            <button type="submit" class="send-btn">ارسال</button>
+    
+        </form>
+    
     </div>
-</div>
-
-</body>
-</html>
+    
+    </body>
+    </html>
+    
